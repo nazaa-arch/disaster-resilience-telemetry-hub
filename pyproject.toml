@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "disaster-resilience-telemetry-hub"
-version = "0.1.0"
+version = "1.0.0"
 description = "Multi-hazard disaster-resilience telemetry aggregation engine and regional startup response hub for Indonesia (Kalimantan, GSIH & 3T)."
 readme = "README.md"
 license = { file = "LICENSE" }
